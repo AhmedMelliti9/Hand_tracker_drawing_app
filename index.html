@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand tracking test 1</title>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-card">
+        <header>
+            <h1>Hand tracking test 1</h1>
+            <div id="gesture-indicator" class="badge">Initialising...</div>
+        </header>
+
+        <div class="viewport">
+            <video class="input_video" autoplay playsinline></video>
+            <canvas id="paint_layer"></canvas>
+            <canvas id="ui_layer"></canvas>
+        </div>
+
+        <footer class="controls">
+            <button id="clearBtn">Clear</button>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
